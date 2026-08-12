@@ -18,11 +18,11 @@
 ## Структура репозитория
 
 ```
-├── heroes.csv              # исходные данные
-├── Heroes_code.R            # скрипт, полностью воспроизводящий график
-├── heroes_R_plot.Rproj      # RStudio-проект
-├── heroes_share.png         # итоговый график
-└── README.md
+heroes.csv               # исходные данные
+Heroes_code.R            # скрипт, воспроизводящий график
+heroes_R_plot.Rproj      # RStudio-проект
+heroes_share.png         # итоговый график
+README.md
 ```
 
 ## Как воспроизвести график
